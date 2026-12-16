@@ -49,12 +49,14 @@ into clear insights and visuals that help people make better decisions.
 
 ### 🚀 Projects
 
-| Project | What it shows | Tools |
-| --- | --- | --- |
-| 🔍 [**Slovak data job market**](https://github.com/lenka-mateckova/sk-data-jobs) | I scraped 467 job ads from profesia.sk and analysed which skills, salaries and cities employers offer. SQL, Excel and Python lead; the median minimum salary is 2,400 € | Python · pandas · BeautifulSoup · matplotlib |
+🛠️ I'm building my first portfolio projects. They'll appear here and in my pinned repositories soon.
 
 <!--
-To add the next project, copy the row above and change the link, the description and the tools.
+When you publish a project, replace the line above with a table like this one:
+
+| Project | What it shows | Tools |
+| --- | --- | --- |
+| [Project name](https://github.com/lenka-mateckova/REPO) | One sentence on the question and the answer you found | SQL · Power BI |
 -->
 
 ---
