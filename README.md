@@ -49,15 +49,9 @@ into clear insights and visuals that help people make better decisions.
 
 ### 🚀 Projects
 
-🛠️ I'm building my first portfolio projects. They'll appear here and in my pinned repositories soon.
-
-<!--
-When you publish a project, replace the line above with a table like this one:
-
 | Project | What it shows | Tools |
 | --- | --- | --- |
-| [Project name](https://github.com/lenka-mateckova/REPO) | One sentence on the question and the answer you found | SQL · Power BI |
--->
+| [Demand for tech jobs in Slovakia](https://github.com/lenka-mateckova/sk-ict-demand) | ICT jobs fell from 15.4 % of online job ads in 2024 to 10.7 % in 2026, and IT support now has more ads than software development (Eurostat data, checked monthly) | SQL · Python · pandas |
 
 ---
 
